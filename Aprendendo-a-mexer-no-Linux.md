@@ -70,7 +70,7 @@ Além dele, temos coisas importantes na pasta pessoal (home). Ativando os arquiv
 - **.config**: onde fica a maior parte dos arquivos de configuração dos aplicativos **[1]**
 - **.local**: usada em casos bem específicos para alterar coisas
 
-**[1]** Artigo indicado sobre arquivos de configuração (ignore a partir de API): [[O que é um arquivo de configuração?](https://www.redhat.com/pt-br/topics/linux/what-configuration-file)](https://www.redhat.com/pt-br/topics/linux/what-configuration-file)
+**[1]** Artigo indicado sobre arquivos de configuração (ignore a partir de API): [O que é um arquivo de configuração?](https://www.redhat.com/pt-br/topics/linux/what-configuration-file)
 
 Em resumo, são poucos os casos além do [[Niri]] que vão te fazer ir para esses arquivos depois de fazer as configurações iniciais do sistema, a não ser que você queira editar algo específico e saiba o que está fazendo.
 
