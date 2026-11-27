@@ -1,5 +1,3 @@
-# Aprendendo a mexer no Linux
-
 Aqui veremos os principais conceitos, comandos e recursos para conseguir usar Linux por conta própria.
 
 Para instruções mais complexas você vai ver um símbolo **[1]** durante o texto, ele indica que mais embaixo tem uma explicação mais detalhada sobre o assunto.
