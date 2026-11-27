@@ -1,5 +1,3 @@
-# Niri
-
 O Niri é o gerenciador de janelas do sistema. Tecnicamente você conseguiria sobreviver só com ele, mas deixa a vida mais inconveniente, por isso usamos o [[Noctalia]] para conectar todo o resto dos componentes necessários para ter um sistema funcional.
 
 O Niri é bem menos amigável que o Noctalia para fazer edições, já que elas têm que ser feitas nos arquivos de configuração em:
