@@ -8,7 +8,7 @@ O Niri é bem menos amigável que o Noctalia para fazer edições, já que elas 
 /home/{usuário}/.config/niri/cfg
 ```
 
-Mas ele conta com uma ótima introdução sobre como mexer nele: [[Introduction - niri](https://niri-wm.github.io/niri/Configuration%3A-Introduction.html)](https://niri-wm.github.io/niri/Configuration%3A-Introduction.html).
+Mas ele conta com uma ótima introdução sobre como mexer nele: [Introduction - niri](https://niri-wm.github.io/niri/Configuration%3A-Introduction.html).
 
 No geral, ele controla:
 
@@ -35,7 +35,7 @@ Okk, muita coisa, mas cada uma dessas está mais ou menos organizada em um arqui
 5. **input**: controle do funcionamento do touchpad e mouse
 6. **keybinds**: atalhos de teclado para todas as coisas do sistema
 7. **layout**: configurações do tamanho dos vãos entre janelas e sombras
-8. **misc** ⚠️: tipo do cursor e blur (não mexa em "environment")
+8. **misc**: tipo do cursor e blur (não mexa em "environment")
 9. **rules**: regras definidas por aplicativo, como quais são bloqueados de gravação
 10. **transparency**: regras definidas por aplicativo para controle da transparência
 
