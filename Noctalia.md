@@ -16,7 +16,7 @@ Isso significa que o Noctalia é responsável por controlar:
 - O papel de parede
 - Ações como print, desligar e reiniciar
 - Widgets e tela de bloqueio
-- [[Plugins](https://noctalia.dev/plugins)](https://noctalia.dev/plugins)
+- [Plugins](https://noctalia.dev/plugins)
 
 No geral, ele é responsável por deixar o sistema funcional. A única coisa que ele não controla é o **gerenciamento de janelas**, que é feito pelo [[Niri]].
 
