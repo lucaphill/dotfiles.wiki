@@ -1,5 +1,3 @@
-# Noctalia
-
 Noctalia é a **shell** do nosso sistema.
 
 Existem dois significados para a palavra shell no Linux:
